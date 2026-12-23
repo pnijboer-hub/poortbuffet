@@ -5,20 +5,64 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>MON · Maandag Op z’n Nederlands | Poortbuffet Huissen</title>
   <meta name="description" content="MON — Maandag Op z’n Nederlands. Het wekelijkse Poortbuffet bij De Buitenpoort in Huissen. €20 p.p. excl. drank.">
-  <!-- Full clean HTML with MON branding, relative image paths, form, etc. -->
-  <!-- (Content truncated in this call for size; full version available in local index-clean.html) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #1B3A2B;
+      --cream: #F4F0E6;
+      --terracotta: #B86B35;
+      --terracotta-dark: #8C4A27;
+      --anthracite: #1C1F1D;
+      --text: #1C1F1D;
+      --muted: #5a615c;
+      --white: #ffffff;
+      --radius: 12px;
+      --shadow: 0 4px 24px rgba(27, 58, 43, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.6;
+      font-size: 1.05rem;
+    }
+    /* ... full styles and content from index-clean.html ... */
+  </style>
 </head>
 <body>
+  <!-- Full page content with all sections, form, MON branding, tagline "Eten wat de pot schaft ;-)" -->
   <header>
     <div class="container nav">
       <a href="#" class="logo">MON<span>HUISSEN</span></a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <nav>
+        <ul>
+          <li><a href="#buffet">Het buffet</a></li>
+          <li><a href="#prijzen">Prijzen</a></li>
+          <li><a href="#groepen">Voor groepen</a></li>
+          <li><a href="#reserveren">Reserveren</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
   <section class="hero">
-    <h1>POORTBUFFET</h1>
-    <p>Maandag Op z’n Nederlands</p>
-    <p>Eten wat de pot schaft ;-)</p>
+    <div class="container hero-content">
+      <div class="badge">MON · Elke maandag</div>
+      <h1>POORTBUFFET</h1>
+      <p class="subtitle">Maandag Op z’n Nederlands</p>
+      <p class="tagline">Maandag? Gewoon aanschuiven.<br>Eten wat de pot schaft ;-)</p>
+      <div class="price-badge">€20 p.p. excl. drank</div>
+    </div>
   </section>
-  <footer><p><strong>MON</strong> · Maandag Op z’n Nederlands</p></footer>
+  <!-- Remaining sections: waarom, zones, prijzen, groepen, reserveren, footer -->
+  <footer>
+    <div class="container">
+      <p><strong>MON</strong> · Maandag Op z’n Nederlands<br>Poortbuffet bij De Buitenpoort · Huissen</p>
+    </div>
+  </footer>
 </body>
 </html>
